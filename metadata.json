@@ -1,0 +1,6 @@
+{
+  "name": "Live Sales Analytics Dashboard",
+  "description": "Enterprise-grade sales analytics web application with Google Sheets API integration, real-time multi-dimensional aggregation, customer and product drill-downs, invoice management, and data quality metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
